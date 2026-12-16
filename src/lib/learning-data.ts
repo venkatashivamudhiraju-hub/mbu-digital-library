@@ -211,9 +211,9 @@ export const tools = [
   },
 ];
 export const student = {
-  studentId: "24102A030169",
-  name: "Manmohan",
-  rollNumber: "24102A030169",
+  studentId: "24102A030165",
+  name: "Shiva",
+  rollNumber: "24102A030165",
   branch: "Data Science",
   section: "DS - 3",
   faculty: {

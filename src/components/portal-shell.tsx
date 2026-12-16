@@ -105,7 +105,7 @@ export function PortalShell({ children }: { children: ReactNode }) {
           <Link to="/" className="flex items-center gap-3">
             <span className="university-mark bg-white px-1.5">
               <img
-                src="/mbu-logo.svg"
+                src="/mbu-logo.jpeg"
                 alt="Mohan Babu University logo"
                 className="h-10 w-10 object-contain"
               />
@@ -116,7 +116,7 @@ export function PortalShell({ children }: { children: ReactNode }) {
                 MOHAN BABU UNIVERSITY
               </span>
               <span className="mt-1 block text-[9px] font-medium tracking-[1.5px] text-muted-foreground sm:text-[10px]">
-                DATA SCIENCE LEARNING PORTAL
+                DIGITAL LIBRARY PORTAL
               </span>
             </span>
           </Link>
@@ -145,7 +145,9 @@ export function PortalShell({ children }: { children: ReactNode }) {
                   className="h-full w-full object-cover"
                 />
               ) : (
-                <div className="grid h-full w-full place-items-center text-sm text-primary">M</div>
+                <div className="grid h-full w-full place-items-center text-sm text-primary">
+                  {student.name?.trim().charAt(0).toUpperCase() || "S"}
+                </div>
               )}
             </div>
 
@@ -199,7 +201,7 @@ export function PortalShell({ children }: { children: ReactNode }) {
                     className="h-full w-full rounded-full object-cover"
                   />
                 ) : (
-                  <span>M</span>
+                    <span>{student.name?.trim().charAt(0).toUpperCase() || "S"}</span>
                 )}
               </div>
 
